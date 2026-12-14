@@ -66,7 +66,7 @@ PoC représentatifs :
 **Périmètre** : bridge Zipper + FundingAccount, 2 236 nSLOC, 19 fichiers,
 commit `86c7854d`. Code déjà audité par Trail of Bits (2025) et Pashov (2025).
 
-**Travail** : 10 hypothèses, 4 PoC Hardhat, 3 insights soumis.
+**Travail** : 10 hypothèses, 4 PoC Hardhat, 3 insights rédigés.
 **Résultat** : 0 Critical / High / Medium.
 
 ### Hypothèses écartées (avec preuve)

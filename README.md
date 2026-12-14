@@ -84,7 +84,7 @@ commit `86c7854d`. Code déjà audité par Trail of Bits (2025) et Pashov (2025)
 | Mint direct sans dépôt finalisé | `onlyRole(MINT_TOKEN_ROLE)` |
 | `createZToken` avec signature forgée | EIP-712 complet + fenêtre 15 min + rôle |
 
-### Insights soumis
+### Insights rédigés
 
 1. **Allowlist externe bloquant les retraits locaux** — `FundingAccount._withdraw` (l. 329).
 2. **Garde anti-répétition contournable** — `nonRepeat` absent de `withdrawTo`/`withdrawFrom`.

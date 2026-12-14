@@ -75,6 +75,8 @@ contract CompromisedChallenge is Test {
      * CODE YOUR SOLUTION HERE
      */
     function test_compromised() public checkSolved {
+        // Cles privees PUBLIQUES, distribuees dans l'enonce du challenge #7
+        // (damnvulnerabledefi.xyz/challenges/compromised). Aucune valeur reelle.
         uint256 pk1 = 0x7d15bba26c523683bfc3dc7cdc5d1b8a2744447597cf4da1705cf6c993063744;
         uint256 pk2 = 0x68bd020ad186b647a691c6a5c0c1529f21ecd09dcc45241402ac60ba377c4159;
 

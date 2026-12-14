@@ -4,7 +4,7 @@ Auditeur indépendant, spécialisé Solidity / DeFi.
 Formation intensive par PoC : 18 challenges Damn Vulnerable DeFi v4 résolus,
 puis un audit competition réel (Polyester, Immunefi) sur 2 236 nSLOC.
 
-Contact : sinavitaminesQgmail.com · @sinavitamines-alt
+Contact : sinavitamines@gmail.com · @sinavitamines-alt
 
 ---
 

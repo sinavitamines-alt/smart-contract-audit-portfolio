@@ -113,7 +113,11 @@ commit `86c7854d`. Code déjà audité par Trail of Bits (2025) et Pashov (2025)
 ## 6. Structure du dépôt
 
 ```
-/dvdefi/         18 tests Foundry patchés (un dossier par challenge)
-/polyester/      AUDIT_NOTES.md + 4 PoC Hardhat
+/dvdefi/              18 tests Foundry patchés (un dossier par challenge)
+/polyester/           AUDIT_NOTES.md + 4 PoC Hardhat
+/PLAYBOOK.md          12 familles de vulnérabilités + protocole de session
+/FINDING_TEMPLATE.md  modèle de rapport prêt à remplir
+/KNOWN_ISSUES.md      known issues et hypothèses par cible
+/README.md            ce document
 /README.md       ce document
 ```

@@ -101,6 +101,20 @@ commit `86c7854d`. Code déjà audité par Trail of Bits (2025) et Pashov (2025)
 5. Rapport : localisation (`fichier:ligne`), preuve, impact, scénario, correctif.
 
 ---
+## Reproduire les tests
+
+Les 18 fichiers de `dvdefi/` sont les tests officiels de Damn Vulnerable DeFi v4,
+patchés avec la solution. Ils s'exécutent dans le dépôt du challenge :
+
+```bash
+git clone --recurse-submodules https://github.com/theredguild/damn-vulnerable-defi.git
+cd damn-vulnerable-defi
+cp -r <ce-dépôt>/dvdefi/* test/
+forge test --match-path "test/puppet/*" -vv
+```
+
+Prérequis : Foundry. Deux challenges (`puppet-v3`, `curvy-puppet`) tournent sur un fork
+mainnet et demandent `MAINNET_FORKING_URL` dans un `.env`.
 
 ## 5. Limites assumées
 
